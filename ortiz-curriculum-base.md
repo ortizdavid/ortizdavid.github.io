@@ -1,7 +1,7 @@
-![Ortiz David](foto.jpg)
+![Ortiz de Arcanjo António David](https://ortizdavid.github.io/foto.jpg)
 
-# ORTIZ DAVID
-**Software Engineer**
+# ORTIZ DE ARCANJO ANTÓNIO DAVID
+**Software Engineer & Systems Architect**
 
 Luanda Province, Angola · Remote (Brazil / International)  
 Phone: +244 936 166 699 · Email: ortizaad1994@gmail.com  
@@ -9,15 +9,15 @@ LinkedIn: [linkedin.com/in/ortiz-david](https://www.linkedin.com/in/ortiz-david)
 
 ## SUMMARY
 
-Software Engineer & Systems Architect with 7+ years of experience analyzing, modeling, and building high-performance distributed systems. Based in Luanda, Angola, working remotely for international markets (specializing in Brazil). Focused on transforming complex business requirements into robust, scalable corporate applications and microservices using Go, .NET, Python, and PHP.
+Software Engineer & Systems Architect with 7+ years of experience analyzing, modeling, and building high-performance distributed systems. Based in Luanda, Angola, working remotely for international markets (specializing in Brazil). Expert in translating complex business requirements into resilient corporate applications and microservices using Go, .NET, Python, and PHP across diverse architectural paradigms (Modular, Microservices, Clean Architecture, Event-Driven, Multi-Tenant SaaS, and Offline-First).
 
 ### Core Focus
-- **Distributed Systems & Resilience:** Microservices architecture, asynchronous messaging, Transactional Outbox, and Circuit Breakers.
+- **Architectural Mastery & Resilience:** Modular, Microservices, Clean Architecture, Event-Driven Architecture, Transactional Outbox, Multi-Tenant SaaS, and Circuit Breakers.
 - **Data Integrity & Security:** Advanced SQL/NoSQL engineering, audit logging, integrity hashing, and secure integrations.
-- **Observability:** End-to-end logging, tracing, and metrics (OpenTelemetry, Prometheus, Grafana, Serilog).
+- **Observability:** End-to-end logging, tracing, and metrics (OpenTelemetry, Prometheus, Grafana).
 - **Strategic Modeling:** System design and technical documentation using C4 Model, UML, and BPMN.
 
-**Tech Stack:** Go, .NET, Python, PHP | PostgreSQL, MySQL, Redis, MongoDB | Docker, MinIO, CI/CD | OpenTelemetry, Serilog
+**Tech Stack:** Go, .NET, Python, PHP | PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ | Docker, MinIO, CI/CD | OpenTelemetry
 
 ## EXPERIENCE
 
@@ -47,6 +47,7 @@ Software Engineer & Systems Architect with 7+ years of experience analyzing, mod
 *October 2022 - April 2023 | Luanda, Angola*
 - Handled requirements gathering, system analysis, business process modeling, and technical documentation.
 - Worked on national license and certificate issuance systems: SIGTT (ANTT) and SIGLC (ANR).
+- Acted as a business-to-application bridge/translator for the offshore development team based in Portugal.
 
 ### Freelance — Software Developer | System Analyst
 *March 2017 - Present | Luanda Province, Angola*
@@ -55,11 +56,10 @@ Software Engineer & Systems Architect with 7+ years of experience analyzing, mod
 
 ## PERSONAL & INDEPENDENT PROJECTS
 
-PERSONAL & INDEPENDENT PROJECTS
-- Sales & Invoicing POS System: Offline-first POS & Billing suite built with Go, Wails, and SQLite for desktop cashiers, paired with a Go backend API and a web admin panel. Features multi-cashier to central server sync, automated IVA calculation, transactional outbox processing, SAF-T (AO) XML export, and non-blocking PDF invoice generation.
-- .
-- Fixed Asset Management System: Enterprise backend solution designed with Clean Architecture for full asset lifecycle management. Handles corporate inventory, physical location tracking, employee assignments, audit logging, file attachments, and operational reporting.
-- Performance Evaluation System: HR platform migrated from a validated PHP core to a clean .NET 10 architecture (PostgreSQL, Redis). Features competency mapping, KPI tracking, 360° feedback, task assignments, role-based dashboards, and automated email reporting.
+- **Sales & Invoicing POS System:** Offline-first POS & Billing suite built with Go, Wails, and SQLite for desktop cashiers, paired with a Go backend API and a web admin panel. Features multi-cashier to central server sync, automated IVA calculation, transactional outbox processing, SAF-T (AO) XML export, and non-blocking PDF invoice generation.
+- **Go Enterprise Architecture Starter Kit (go-enterprise-micro):** Production-grade microservices template for multi-tenant SaaS. Features Clean Architecture, RabbitMQ outbox pattern, Atlas HCL multi-tenant database scoping, autonomous self-healing runtime with No-Op fallbacks, OpenTelemetry instrumentation (Jaeger/Grafana), Go pprof, and a custom CLI scaffolding generator.
+- **Fixed Asset Management System:** Enterprise backend solution designed with Clean Architecture for full asset lifecycle management. Handles corporate inventory, physical location tracking, employee assignments, audit logging, file attachments, and operational reporting.
+- **Performance Evaluation System:** HR platform migrated from a validated PHP core to a clean .NET 10 architecture (PostgreSQL, Redis). Features competency mapping, KPI tracking, 360° feedback, task assignments, role-based dashboards, and automated email reporting.
 
 ## EDUCATION
 
