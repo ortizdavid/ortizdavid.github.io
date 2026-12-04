@@ -55,9 +55,11 @@ Software Engineer & Systems Architect with 7+ years of experience analyzing, mod
 
 ## PERSONAL & INDEPENDENT PROJECTS
 
-- **Performance Evaluation System:** HR platform for competency mapping, KPI tracking, approval workflows, and 360° feedback.
-- **Fixed Asset Management System:** Corporate asset control platform focused on tracking, depreciation, audit logs, and data integrity.
-- **Sales & Invoicing POS System:** Point-of-sale and billing application covering sales flow, invoice generation, tax calculation, and document export.
+PERSONAL & INDEPENDENT PROJECTS
+- Sales & Invoicing POS System: Offline-first POS & Billing suite built with Go, Wails, and SQLite for desktop cashiers, paired with a Go backend API and a web admin panel. Features multi-cashier to central server sync, automated IVA calculation, transactional outbox processing, SAF-T (AO) XML export, and non-blocking PDF invoice generation.
+- .
+- Fixed Asset Management System: Enterprise backend solution designed with Clean Architecture for full asset lifecycle management. Handles corporate inventory, physical location tracking, employee assignments, audit logging, file attachments, and operational reporting.
+- Performance Evaluation System: HR platform migrated from a validated PHP core to a clean .NET 10 architecture (PostgreSQL, Redis). Features competency mapping, KPI tracking, 360° feedback, task assignments, role-based dashboards, and automated email reporting.
 
 ## EDUCATION
 
